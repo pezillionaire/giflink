@@ -21,9 +21,9 @@
   },
   "homepage": "https://gifl.ink",
   "devDependencies": {
-    "@11ty/eleventy": "^1.0.2"
+    "@11ty/eleventy": "^3.1.8"
   },
   "dependencies": {
-    "gh-pages": "^4"
+    "gh-pages": "^6.3.0"
   }
 }

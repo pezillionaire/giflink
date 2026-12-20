@@ -1,12 +1,11 @@
 ---
-title: 'gifl.ink'
+title: "gifl.ink"
 ---
 
 <!doctype html>
 <html lang="en">
-
   <head>
-    <meta charset="utf-8">
+    <meta charset="utf-8" />
     <title>{{ giflink }}</title>
     <style>
       @counter-style file {
@@ -16,7 +15,9 @@ title: 'gifl.ink'
       }
 
       body {
-        font-family: ui-monospace, Menlo, Monaco, "Source Code Pro", "Fira Mono", "Droid Sans Mono", "Courier New", monospace;
+        font-family:
+          ui-monospace, Menlo, Monaco, "Source Code Pro", "Fira Mono",
+          "Droid Sans Mono", "Courier New", monospace;
         background-color: #f2f2f2;
         font-size: 1rem;
         line-height: 1.5;
@@ -79,11 +80,19 @@ title: 'gifl.ink'
     <hr />
     <ul>
       {% for images in imgList %}
-      <li><a href="{{ images.name }}">{{ images.name }}</a><small>[{{ images.size }}]</small></li>
+      <li>
+        <a href="{{ images.name }}">{{ images.name }}</a
+        ><small>[{{ images.size }}]</small>
+      </li>
       {% endfor %}
     </ul>
     <hr />
-    <p>&rightarrow; a <a rel="me" href="https://mastodon.social/@pezillionaire">pezillionaire</a> cyber page.</p>
+    <p>
+      &rightarrow; a
+      <a rel="me" href="https://mastodon.social/@pezillionaire"
+        >pezillionaire</a
+      >
+      cyber page.
+    </p>
   </body>
-
 </html>
